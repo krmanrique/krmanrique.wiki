@@ -1,0 +1,1 @@
+<details> #requerimientos funcionales </details>
