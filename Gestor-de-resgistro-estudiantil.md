@@ -1,1 +1,1 @@
-<details> #requerimientos funcionales </details>
+#requerimientos funcionales
