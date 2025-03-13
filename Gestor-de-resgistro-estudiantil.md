@@ -7,7 +7,6 @@
 
 ## Requerimientos no funcionales
 |-El sistema debe  responder a la busqueda de estudiantes en menos de 2 segundos|
-|------------------------------------------------------------------------------|
 |- El sistema debe tener la capacidad de almacenar 1.000 registros sin degradar el rendimiento|
 |- El sistema debe tener una interfaz intuitiva y fácil de usar|
 
