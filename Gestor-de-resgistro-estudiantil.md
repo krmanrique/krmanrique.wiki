@@ -1,7 +1,6 @@
 <html>
 <body>
 <h1>Requerimientos del Sistema</h1>
-
 <h2>Requerimientos Funcionales</h2>
 
 ID | Descripción
@@ -22,5 +21,4 @@ RF4 | Permitir que el sistema ordene la lista de estudiantes según criterios es
 <p>El sistema final debe permitir la gestión de estudiantes de manera eficiente y escalable, considerando las mejores prácticas de diseño y desarrollo.</p></body></html><!--EndFragment-->
 </body>
 </html>
-
 
