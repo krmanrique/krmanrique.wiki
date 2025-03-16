@@ -1,7 +1,7 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Requerimientos del Sistema</h1>
-<p>Este documento describe los requerimientos del sistema para la gestión de estudiantes en un salón de clases.</p>
+<h1>Requerimientos del Sistema</h1>
+
 <h2>Requerimientos Funcionales</h2>
 
 ID | Descripción
