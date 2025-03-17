@@ -60,5 +60,50 @@ Se ha seleccionado el patrón **Modelo-Vista-Controlador (MVC)** como base de la
 Se optó por una base de datos relacional debido a la necesidad de mantener la integridad y estructura de los datos de los estudiantes. Además, se implementarán índices en la base de datos para mejorar el rendimiento en la búsqueda. Se aplicarán técnicas de paginación y caché para optimizar el acceso a grandes volúmenes de datos, garantizando tiempos de respuesta rápidos y una experiencia fluida para el usuario.
 
 
+## Historias de Usuario
 
+| ID  | Historia |
+|-----|----------------------------------------------------------------------------------------------|
+| HU1 | Como profesor, quiero buscar un estudiante en la lista por su nombre para encontrarlo rápidamente. |
+| HU2 | Como profesor, quiero buscar un estudiante en la lista por su edad para identificarlo fácilmente. |
+| HU3 | Como profesor, quiero ordenar la lista de estudiantes por nombre para visualizar la información de manera organizada. |
+| HU4 | Como profesor, quiero ordenar la lista de estudiantes por edad para facilitar la agrupación por rangos de edad. |
+| HU5 | Como profesor, quiero eliminar un estudiante del sistema para mantener actualizada la lista. |
+| HU6 | Como profesor, quiero actualizar la información de un estudiante para corregir errores o cambios en sus datos. |
 
+# Requerimientos Arquitectónicamente Significativos (ASR)
+
+## 1. Capacidad de Crecimiento
+  **Definición:** El sistema necesita adaptarse al incremento progresivo de usuarios estudiantes manteniendo óptimos niveles de desempeño.
+  **Efectos sobre la Arquitectura:**
+   * Incorporación de una base de datos relacional con indexación para potenciar consultas y clasificaciones.
+   * Implementación de sistemas de paginación en las solicitudes para evitar la saturación del motor de base de datos.
+   * Planificación de expansión horizontal mediante distribución de carga ante demandas elevadas.
+
+## 2. Velocidad y Optimización
+  **Definición:** Los procesos de exploración y ordenamiento de perfiles estudiantiles deben ejecutarse en un tiempo máximo de 2 segundos para conjuntos de hasta 1.000 expedientes.
+  **Efectos sobre la Arquitectura:**
+   * Aplicación estratégica de índices en el repositorio de datos para acelerar las operaciones de consulta.
+   * Utilización de mecanismos de memoria caché para minimizar solicitudes redundantes.
+   * Desarrollo con estructuras de datos altamente eficientes como árboles equilibrados para maximizar la rapidez en búsquedas.
+
+## 3. Facilidad de Actualización y Estructura Modular
+  **Definición:** El diseño arquitectónico debe facilitar la incorporación de cambios y perfeccionamientos sin comprometer la operatividad general del sistema.
+  **Efectos sobre la Arquitectura:**
+   * Integración del paradigma Modelo-Vista-Controlador (MVC) para lograr una clara separación de funciones.
+   * Aprovechamiento de la inyección de dependencias para reducir el acoplamiento entre componentes.
+   * Estructuración del código en módulos independientes para facilitar la integración futura de nuevas características.
+
+## 4. Protección y Administración de Permisos
+  **Definición:** El acceso a la modificación de información estudiantil estará restringido exclusivamente a usuarios con credenciales verificadas.
+  **Efectos sobre la Arquitectura:**
+   * Construcción de un sistema de autenticación y autorización jerárquica mediante tecnologías JWT u OAuth.
+   * Implementación de técnicas de encriptación para datos confidenciales almacenados.
+   * Establecimiento de defensas contra ataques de inyección SQL y validadores rigurosos de entrada para reducir vulnerabilidades potenciales.
+
+## 5. Continuidad Operativa y Fiabilidad
+  **Definición:** La plataforma debe asegurar una tasa de funcionamiento ininterrumpido superior al 99.9%.
+  **Efectos sobre la Arquitectura:**
+   * Despliegue en infraestructura cloud con garantías de alta disponibilidad (AWS, Azure, Heroku).
+   * Configuración de respaldos periódicos automatizados de la información para salvaguardar datos críticos.
+   * Implementación de sistemas de monitorización y registro de incidencias para identificar y resolver problemas proactivamente.
