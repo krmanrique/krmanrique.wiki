@@ -1,1 +1,1 @@
-Welcome to the krmanrique wiki!
+Hi!👋 Welcome to the krmanrique wiki! 
