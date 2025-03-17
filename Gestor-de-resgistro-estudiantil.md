@@ -120,6 +120,7 @@ Se optó por una base de datos relacional debido a la necesidad de mantener la i
 # Codigo
 
 class Estudiante:
+
     def __init__(self, nombre, edad):
         self.nombre = nombre
         self.edad = edad
@@ -128,6 +129,7 @@ class Estudiante:
         return f"{self.nombre}, {self.edad} años"
 
 class SistemaEstudiantes:
+
     def __init__(self):
         self.estudiantes = []
 
