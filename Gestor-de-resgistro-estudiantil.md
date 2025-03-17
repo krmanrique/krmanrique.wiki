@@ -34,7 +34,30 @@
 - **Eficiencia:** Respuestas rápidas en la búsqueda y ordenamiento de estudiantes.
 - **Escalabilidad:** Soporte para grandes volúmenes de datos sin degradación del rendimiento.
 
+# Arquitectura de Software y Decisiones de Diseño
 
+## 1. Introducción
+
+Este documento describe la arquitectura de software elegida para la gestión de estudiantes en un salón de clases. La solución está diseñada para ser escalable, eficiente y fácil de mantener, permitiendo la búsqueda y organización de los estudiantes mediante una interfaz intuitiva.
+
+## 2. Estilo Arquitectónico
+
+Se ha seleccionado el patrón **Modelo-Vista-Controlador (MVC)** como base de la arquitectura, ya que permite una mejor organización del código y facilita la escalabilidad del sistema.
+
+- **Modelo (M):** Define la estructura de los datos y maneja la lógica de almacenamiento y recuperación en la base de datos.
+- **Vista (V):** Proporciona la interfaz gráfica para la interacción con el usuario.
+- **Controlador (C):** Gestiona las solicitudes del usuario, interactúa con el modelo y actualiza la vista.
+
+## 3. Tecnologías y Herramientas
+
+- **Backend:** Django (Python).
+- **Base de Datos:** PostgreSQL, elegida por su estabilidad, seguridad y capacidad de escalabilidad.
+- **Frontend:** HTML, CSS y JavaScript para el desarrollo de la interfaz de usuario.
+- **Despliegue:** Docker + Servidor en la nube (Heroku o AWS).
+
+## 4. Decisiones de Diseño Clave
+
+Se optó por una base de datos relacional debido a la necesidad de mantener la integridad y estructura de los datos de los estudiantes. Además, se implementarán índices en la base de datos para mejorar el rendimiento en la búsqueda. Se aplicarán técnicas de paginación y caché para optimizar el acceso a grandes volúmenes de datos, garantizando tiempos de respuesta rápidos y una experiencia fluida para el usuario.
 
 
 
