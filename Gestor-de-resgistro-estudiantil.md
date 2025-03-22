@@ -219,4 +219,4 @@ Lista ordenada: [{'nombre': 'Laura', 'edad': 25}]
 ---
 
 ## Enlace reositorio:
-https://github.com/krmanrique/krmanrique/wiki/Gestor-de-resgistro-estudiantil
+[Texto del enlace](https://github.com/krmanrique/krmanrique/wiki/Gestor-de-resgistro-estudiantil)
