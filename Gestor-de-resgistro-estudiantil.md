@@ -216,3 +216,7 @@ Ordenar por (nombre/edad): edad
 Orden inverso? (s/n): s  
 Lista ordenada: [{'nombre': 'Laura', 'edad': 25}]
 
+---
+
+## Enlace reositorio:
+https://github.com/krmanrique/krmanrique/wiki/Gestor-de-resgistro-estudiantil
