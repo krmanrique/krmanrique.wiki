@@ -43,6 +43,7 @@ ASR1 | El sistema debe realizar operaciones sin operadores aritméticos.
 ASR2 | El sistema debe permitir añadir nuevas operaciones sin alterar las existentes.
 ASR3 | El sistema debe validar y controlar errores en la interacción con el usuario.
 
+---
 
 ## Escenarios de Calidad
 
@@ -70,6 +71,7 @@ ASR3 | El sistema debe validar y controlar errores en la interacción con el usu
 | SC5 | Usuario ingresando datos inválidos. | El usuario ingresa letras o caracteres no numéricos. | Módulo de entrada de datos. | Programa en ejecución local. | El sistema debe mostrar un mensaje de error y solicitar la información de nuevo. | El sistema no debe finalizar, y debe guiar al usuario para reingresar el dato. |
 | SC6 | Usuario interactuando con el menú. | El usuario selecciona opciones desde el menú principal. | Módulo de interfaz. | Programa en ejecución local. | El sistema debe mostrar las opciones de forma clara y comprensible. | El usuario debe poder navegar sin dificultades ni confusiones. |
 
+---
 
 ## Justificación de Decisiones Arquitectónicas
 
