@@ -60,9 +60,9 @@ ASR3 | El sistema debe validar y controlar errores en la interacción con el usu
 
 | ID | Fuente | Desarrollador. | Estímulo | Artefacto | Ambiente | Respuesta | Medida de la Respuesta |
 |----|--------|----------------|----------|-----------|-----------|-----------|-----------------------|
-| SC3 | Desarrollador modificando el código. | Se necesita agregar una nueva operación (ejemplo: potencia). | Módulo de operaciones. | Ambiente de desarrollo. | El sistema debe permitir la adición sin afectar operaciones existentes. | La nueva operación debe integrarse correctamente sin modificar las existentes. |
-| SC4 | Desarrollador corrigiendo un error. | Se detecta un error en una operación existente. | Módulo de operaciones. | Ambiente de desarrollo. | El sistema debe facilitar la localización y corrección del error. | El código debe permitir corregir el error sin generar fallos en otras funciones. |
-
+| SC3 | Desarrollador modificando el código. | Se necesita agregar una nueva operación (ejemplo: potencia). | Módulo de operaciones. | Ambiente de desarrollo. | El sistema debe permitir la adición sin afectar operaciones existentes. | La nueva operación debe integrarse correctamente sin modificar las existentes. | La nueva operación debe integrarse en menos de 15 minutos y sin modificar el código de las operaciones previas. |
+| SC4 | Desarrollador corrigiendo un error. | Se detecta un error en una operación existente. | Módulo de operaciones. | Ambiente de desarrollo. | El sistema debe facilitar la localización y corrección del error. | El código debe permitir corregir el error sin generar fallos en otras funciones. | El error debe poder ser identificado y corregido en menos de 15 minutos, sin que afecte otras operaciones. |
+---
 
 ### Atributo: Usabilidad
 
